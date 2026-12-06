@@ -1,6 +1,6 @@
 # taptap-minigame-mcp
 
-> 把本机跑通的 **TapTap 小游戏 MCP 服务**整理成一份开箱即用的开源项目：客户端配置模板、52 个工具的中文手册、可运行的环境自检脚本。
+> 正常情况下请优先使用 **TapTap 官方安装**；**仅当官方安装无法完成时**（网络受限、npx 拉包失败等），使用本项目提供的配置模板与本地运行方式可实现快速安装。附加内容：52 个工具中文手册、环境自检脚本。
 
 ![Node](https://img.shields.io/badge/node-%3E%3D18.14.1-339933?logo=node.js)
 ![Tools](https://img.shields.io/badge/MCP%20tools-52-2ea44f)
@@ -8,24 +8,35 @@
 
 ---
 
-## 先说清楚：这不是服务端源码
+## 适用场景与附加说明
 
-本仓库 **不包含、也不复制** TapTap 官方 MCP 服务端的代码。核心能力来自官方 npm 包
-[`@taptap/instant-games-open-mcp`](https://www.npmjs.com/package/@taptap/instant-games-open-mcp)
-（版本 `1.24.16`，作者 TapTap Team，MIT 协议，
-[官方仓库](https://github.com/taptap/instant-games-open-mcp)）。
+**首选：TapTap 官方安装。** `npx -y @taptap/instant-games-open-mcp` 或
+`npm install -g @taptap/instant-games-open-mcp`，详见
+[官方仓库](https://github.com/taptap/instant-games-open-mcp) 与
+[npm 包页面](https://www.npmjs.com/package/@taptap/instant-games-open-mcp)。
 
-本仓库做的是「最后一公里」的整理工作：
+**备用：官方安装不可用时的快速安装。** 当官方渠道无法访问、npx 拉包失败或网络受限时，
+直接复制 `configs/` 中的客户端配置模板，用 Node 指向已安装的 `dist/server.js`，
+即可快速完成 MCP 接入（见下方「方式二」）。**本项目仅用于无法正常在 TapTap 官方安装时使用，
+不替代官方安装或官方文档。**
+
+### 附加说明
+
+- 本仓库 **不包含、也不复制** TapTap 官方 MCP 服务端的代码。核心能力来自官方 npm 包
+  [`@taptap/instant-games-open-mcp`](https://www.npmjs.com/package/@taptap/instant-games-open-mcp)
+  （版本 `1.24.16`，作者 TapTap Team，MIT 协议，
+  [官方仓库](https://github.com/taptap/instant-games-open-mcp)）。
+- 本项目只做「最后一公里」的第三方整理：
 
 | 官方包已经提供 | 本仓库补充 |
 | --- | --- |
 | MCP 服务端、52 个工具、OAuth 认证 | 多种 AI 客户端可直接复制的配置模板 |
 | 63 KB 的详细 README | 52 个工具按场景分类的中文速查手册 |
-| npm / npx 安装方式 | 本机「固定版本 + 绝对路径」的离线启动方案 |
+| npm / npx 安装方式 | 官方安装不可用时「固定版本 + 绝对路径」的本地启动方案 |
 | 运行时代码 | `npm run verify` 一键自检 + `tools/list` 真实握手 |
 | — | `npm run tools:sync` 从本地包重新提取工具清单 |
 
-> 换句话说：**装官方包，用本仓库的配置**。升级官方包后跑一次 `npm run tools:sync` 即可同步工具清单。
+> 工具行为、参数与服务端问题请以上游官方文档为准；升级官方包后跑一次 `npm run tools:sync` 即可同步工具清单。
 
 ---
 
@@ -37,7 +48,7 @@
 - npm / pnpm
 - 一个 TapTap 开发者账号（首次使用需扫码授权）
 
-### 方式一：npx（推荐，官方方式）
+### 方式一：官方安装（首选）
 
 无需安装，AI 客户端直接拉起：
 
@@ -61,7 +72,7 @@ npm run verify       # 验证环境 + 与 MCP 服务握手，确认 52 个工具
 
 > 固定 `@1.24.16` 而不是 `latest`，可避免上游更新导致本机行为漂移；升级时改这一处即可。
 
-### 方式二：本地安装 + 绝对路径（本机实际用法，离线友好）
+### 方式二：本地快速安装（官方安装不可用时）
 
 适合已经把包装到固定目录、不希望每次走 npx 缓存的场景：
 

@@ -1,7 +1,7 @@
 {
   "name": "taptap-minigame-mcp",
   "version": "1.0.0",
-  "description": "开箱即用的 TapTap 小游戏 MCP 接入配置、52 个工具中文手册与环境自检脚本",
+  "description": "TapTap 小游戏 MCP 第三方接入整理：官方安装不可用时的快速安装备用方案，含 52 个工具中文手册与环境自检脚本",
   "type": "module",
   "private": true,
   "license": "MIT",
