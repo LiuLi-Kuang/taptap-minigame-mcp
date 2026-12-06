@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "taptap-minigame": {
+      "command": "npx",
+      "args": ["-y", "@taptap/instant-games-open-mcp@1.24.16"],
+      "env": {
+        "TAPTAP_MCP_WORKSPACE_ROOT": "${workspaceFolder}"
+      }
+    }
+  }
+}

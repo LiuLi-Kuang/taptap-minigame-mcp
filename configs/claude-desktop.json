@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "taptap-minigame": {
+      "command": "npx",
+      "args": ["-y", "@taptap/instant-games-open-mcp@1.24.16"]
+    }
+  }
+}

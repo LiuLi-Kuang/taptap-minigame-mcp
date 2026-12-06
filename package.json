@@ -1,0 +1,39 @@
+{
+  "name": "taptap-minigame-mcp",
+  "version": "1.0.0",
+  "description": "开箱即用的 TapTap 小游戏 MCP 接入配置、52 个工具中文手册与环境自检脚本",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "LiuLi-Kuang",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "taptap",
+    "minigame",
+    "h5-game",
+    "leaderboard",
+    "ai-agent",
+    "workbuddy",
+    "claude-desktop",
+    "cursor"
+  ],
+  "engines": {
+    "node": ">=18.14.1"
+  },
+  "scripts": {
+    "verify": "node scripts/verify.mjs",
+    "tools:sync": "node scripts/sync-tools.mjs"
+  },
+  "dependencies": {
+    "@taptap/instant-games-open-mcp": "1.24.16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LiuLi-Kuang/taptap-minigame-mcp.git"
+  },
+  "homepage": "https://github.com/LiuLi-Kuang/taptap-minigame-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/LiuLi-Kuang/taptap-minigame-mcp/issues"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "taptap-minigame": {
+      "command": "node",
+      "args": ["D:/your/path/node_modules/@taptap/instant-games-open-mcp/dist/server.js"]
+    }
+  }
+}

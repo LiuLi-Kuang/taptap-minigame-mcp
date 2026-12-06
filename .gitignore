@@ -1,0 +1,14 @@
+node_modules/
+package-lock.json
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/*
+!.vscode/mcp.json
+.venv/
+dist/
+*.tmp
